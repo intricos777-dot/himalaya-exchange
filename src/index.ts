@@ -343,7 +343,7 @@ setInterval(() => {
 
 // ── Start ───────────────────────────────────────────────────────
 
-server.listen(PORT, '0.0.0.0', () => {
+server.listen(PORT, '127.0.0.1', () => {
   console.log(`Himalaya Exchange API running on http://localhost:${PORT}`);
   console.log(`WebSocket: ws://localhost:${PORT}/ws`);
   console.log(`Trading pairs: ${SYMBOLS.map((s) => s.symbol).join(', ')}`);
